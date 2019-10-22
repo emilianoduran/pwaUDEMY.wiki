@@ -39,6 +39,12 @@ Eventos | Descripción
 
 
 <figure>
-  <img src="./Doc/img/intro.png" style="width:800px" alt="Captura de pantalla diapositiva del curso"/>
-  <figcaption>¿Cómo trabaja un service worker?</figcaption>
+  <img src="https://github.com/emilianoduran/pwaUDEMY/blob/service-worker/Doc/img/intro.png" style="width:800px" alt="Captura de pantalla diapositiva del curso"/>
+  <figcaption>¿Cómo trabaja un sitio web? - Habitualmente cuando se carga un sitio web se hacen las peticiones al servidor. Archivos html, css,Javascripta y demás assets(imágenes, vídeos, audios). Un a  vez que el servidor recepta las peticiones envia las respuestas para que el navegador pueda construir el sitio web. Cada vez que hacemos un "refresh"del navegador ocurre esto. El service worker será el encargado de recibir esas peticiones y dependiendo de su estado y el estado de la conexión. Si los archivos se encuentran almacenados en cache, el sw devolverá esa respuesta, de lo contrario la información continuará hasta el servidor hasta conseguir la resolución. Que podrían ser los archivos solicitados o un error 404 "no encontrado"</figcaption>
+</figure>
+
+***
+<figure>
+  <img src="https://github.com/emilianoduran/pwaUDEMY/blob/service-worker/Doc/img/intro2.png" style="width:800px" alt="Captura de pantalla diapositiva del curso"/>
+  <figcaption>¿Cómo trabaja un sitio web? - Habitualmente cuando se carga un sitio web se hacen las peticiones al servidor. Archivos html, css,Javascripta y demás assets(imágenes, vídeos, audios). Un a  vez que el servidor recepta las peticiones envia las respuestas para que el navegador pueda construir el sitio web. Cada vez que hacemos un "refresh"del navegador ocurre esto. El service worker será el encargado de recibir esas peticiones y dependiendo de su estado y el estado de la conexión. Si los archivos se encuentran almacenados en cache, el sw devolverá esa respuesta, de lo contrario la información continuará hasta el servidor hasta conseguir la resolución. Que podrían ser los archivos solicitados o un error 404 "no encontrado"</figcaption>
 </figure>
