@@ -48,3 +48,10 @@ Eventos | Descripción
   <img src="https://github.com/emilianoduran/pwaUDEMY/blob/service-worker/Doc/img/intro2.png" style="width:800px" alt="Captura de pantalla diapositiva del curso"/>
   <figcaption>¿Cómo funciona el service worker? - Una vez creado el SW será el encargado de recibir esas peticiones y resolverá dependiendo de su estado y el estado de la conexión. Si los archivos se encuentran almacenados en cache, el sw devolverá esa respuesta, de lo contrario la información continuará hasta el servidor hasta conseguir la resolución. Que podrían ser los archivos solicitados o un error 404 "no encontrado". Las solicitudes que podría procesar son, archivos estáticos (html, css, js, img y demás assets) o solicitudes a distintas apis, y bases de datos locales en el dispositivo del cliente.En caso de poseer esta información dará la respuesta en lugar del servidor aún sin conexión a Internet. </figcaption>
 </figure>
+
+***
+
+<figure>
+  <img src="https://github.com/emilianoduran/pwaUDEMY/blob/service-worker/Doc/img/intro3.png" style="width:800px" alt="Captura de pantalla diapositiva del curso"/>
+  <figcaption>**Corre en el background ** - Una vez creado el SW será el encargado de recibir esas peticiones y resolverá dependiendo de su estado y el estado de la conexión. Si los archivos se encuentran almacenados en cache, el sw devolverá esa respuesta, de lo contrario la información continuará hasta el servidor hasta conseguir la resolución. Que podrían ser los archivos solicitados o un error 404 "no encontrado". Las solicitudes que podría procesar son, archivos estáticos (html, css, js, img y demás assets) o solicitudes a distintas apis, y bases de datos locales en el dispositivo del cliente.En caso de poseer esta información dará la respuesta en lugar del servidor aún sin conexión a Internet. </figcaption>
+</figure>
