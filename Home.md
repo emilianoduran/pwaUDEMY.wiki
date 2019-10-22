@@ -4,20 +4,14 @@
 > Notificaciones PUSH, sincronización sin conexión, modos offline, instalaciones, indexedDB, push server, share y más.
 
 ⭐⭐⭐⭐⭐ 4,8 (1.216 valoraciones) | 4.816 estudiantes inscritos
-
 [Creado por Fernando Herrera](https://www.udemy.com/user/550c38655ec11/)
-### Lo que aprenderás
-- [x] Convertir cualquier aplicación web o página web en una PWA
-- [x] Recibir Push Notifications a tu aplicación web o página web
-- [x] Postear información inclusive si tu webapp o sitio web esta offline
-- [x] Uso de recursos nativos del dispositivo
-- [x] Crear tu propio Push Server
-- [x] Manejar diferentes técnicas para que tu aplicación funcione offline
-- [x] Conocer a profundidad el Fetch API
-- [x] Y mucho más
-
-
-
+### Este curso incluye
+- [x] 14,5 horas de vídeo bajo demanda
+- [x] 32 artículos
+- [x] 42 recursos descargables
+- [x] Acceso de por vida
+- [x] Acceso en dispositivos móviles y TV
+- [x] Certificado de finalización
 ## Contenido del curso 
 
 **Módulo I : Introducción** | **09:22 min**
@@ -61,3 +55,17 @@ Leer archivos HTML | 04:25
 Tarea: Reforzamiento sobre las promesas y fetch | 09:31
 Documentaciones adicionales | 00:10
 Código fuente de la sección | 00:10
+**Service Worker y Fetch Event** | **01:02:25 Horas**
+Introducción a la sección  | 02:56
+Temas puntuales de la sección | 00:16
+Introducción al Service Worker | 05:56
+Inicio del proyecto - Service Worker básico | 05:49
+Instalación del Service Worker | 10:20
+Service Worker - Fetch Event | 11:20
+Formas válidas para realizar peticiones desde el evento Fetch | 05:51
+Modificando la respuesta de la petición Fetch | 04:37
+Tarea - Interceptar y modificar peticiones | 03:28
+Manejo de errores en el Fetch Event | 11:25
+Nota: Manejo de errores en el Fetch | 00:12
+Código fuente de la sección | 00:14
+Examen sobre Service Workers | 10 preguntas
